@@ -19,7 +19,7 @@
     "vue": "3.5.47",
     "vue-cli-plugin-vuetify": "2.5.8",
     "vue-router": "5.7.1",
-    "vuetify": "4.4.0",
+    "vuetify": "4.4.1",
     "vuex": "4.1.0",
     "webfontloader": "1.6.28",
     "webpack-plugin-vuetify": "3.1.3"
