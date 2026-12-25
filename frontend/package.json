@@ -16,7 +16,7 @@
     "core-js": "3.51.0",
     "eslint-plugin-vue": "10.13.0",
     "roboto-fontface": "0.10.0",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-cli-plugin-vuetify": "2.5.8",
     "vue-router": "5.7.5",
     "vuetify": "4.4.1",
